@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "khidma", "khidma\khidma.vbproj", "{276D1539-EE31-4619-8524-E783E2A0BBC4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{276D1539-EE31-4619-8524-E783E2A0BBC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{276D1539-EE31-4619-8524-E783E2A0BBC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{276D1539-EE31-4619-8524-E783E2A0BBC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{276D1539-EE31-4619-8524-E783E2A0BBC4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {43A7157E-CD09-49F9-A8D4-BAD518FE5AD3}
+	EndGlobalSection
+EndGlobal

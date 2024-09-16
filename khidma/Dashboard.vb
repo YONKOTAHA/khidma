@@ -1,0 +1,29 @@
+﻿Public Class Dashboard
+    Private Sub Guna2CircleButton2_Click(sender As Object, e As EventArgs) Handles BTN_SUPPORT.Click
+        Support.Show()
+        Me.Close()
+    End Sub
+
+    Private Sub BTN_CLIENT_Click(sender As Object, e As EventArgs) Handles BTN_CLIENT.Click
+        Client.Show()
+        Me.Close()
+    End Sub
+
+    Private Sub BTN_PRO_Click(sender As Object, e As EventArgs) Handles BTN_PRO.Click
+        Professional.Show()
+        Me.Close()
+    End Sub
+
+    Private Sub BTN_LOGOUT_Click(sender As Object, e As EventArgs) Handles BTN_LOGOUT.Click
+        Dim response As Integer
+
+        response = MessageBox.Show("Are you sure you want to lose the Application?", "khidma",
+                   MessageBoxButtons.YesNo, MessageBoxIcon.Question)
+
+        If response = vbYes Then
+
+            Application.ExitThread()
+
+        End If
+    End Sub
+End Class
