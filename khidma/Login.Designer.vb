@@ -33,7 +33,7 @@ Partial Class Login
         'TPASS
         '
         Me.TPASS.BackColor = System.Drawing.Color.Transparent
-        Me.TPASS.BorderColor = System.Drawing.Color.FromArgb(CType(CType(64, Byte), Integer), CType(CType(0, Byte), Integer), CType(CType(0, Byte), Integer))
+        Me.TPASS.BorderColor = System.Drawing.Color.White
         Me.TPASS.BorderRadius = 10
         Me.TPASS.Cursor = System.Windows.Forms.Cursors.IBeam
         Me.TPASS.DefaultText = ""
@@ -45,6 +45,7 @@ Partial Class Login
         Me.TPASS.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TPASS.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.TPASS.Location = New System.Drawing.Point(92, 285)
+        Me.TPASS.Margin = New System.Windows.Forms.Padding(4, 4, 4, 4)
         Me.TPASS.Name = "TPASS"
         Me.TPASS.PasswordChar = Global.Microsoft.VisualBasic.ChrW(9679)
         Me.TPASS.PlaceholderText = ""
@@ -55,7 +56,7 @@ Partial Class Login
         'CLG
         '
         Me.CLG.BackColor = System.Drawing.Color.Transparent
-        Me.CLG.BorderColor = System.Drawing.Color.FromArgb(CType(CType(64, Byte), Integer), CType(CType(0, Byte), Integer), CType(CType(0, Byte), Integer))
+        Me.CLG.BorderColor = System.Drawing.Color.White
         Me.CLG.BorderRadius = 10
         Me.CLG.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed
         Me.CLG.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
