@@ -118,6 +118,7 @@ Partial Class Dashboard
         Me.Controls.Add(Me.BTN_PRO)
         Me.Controls.Add(Me.BTN_LOGOUT)
         Me.Controls.Add(Me.BTN_CLIENT)
+        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.MinimizeBox = False
         Me.Name = "Dashboard"

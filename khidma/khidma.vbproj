@@ -48,7 +48,7 @@
     <OptionInfer>On</OptionInfer>
   </PropertyGroup>
   <PropertyGroup>
-    <ApplicationIcon>ICON.ico</ApplicationIcon>
+    <ApplicationIcon>KHIDMA-ICON.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
@@ -181,6 +181,12 @@
     <Compile Include="Professional.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="REPLY.Designer.vb">
+      <DependentUpon>REPLY.vb</DependentUpon>
+    </Compile>
+    <Compile Include="REPLY.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Splach_screen.Designer.vb">
       <DependentUpon>Splach_screen.vb</DependentUpon>
     </Compile>
@@ -212,6 +218,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Professional.resx">
       <DependentUpon>Professional.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPLY.resx">
+      <DependentUpon>REPLY.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Splach_screen.resx">
       <DependentUpon>Splach_screen.vb</DependentUpon>
@@ -304,6 +313,8 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="ICON.ico" />
+    <Content Include="KHIDMA-ICON.ico" />
+    <None Include="Resources\KHIDMA-REPSOND-FORM.png" />
     <None Include="Resources\KHIDMA-SUPPORT-FORM.png" />
     <None Include="Resources\KHIDMA-CLIENT-FORM1.png" />
     <None Include="Resources\CLOSE-BLACK.png" />

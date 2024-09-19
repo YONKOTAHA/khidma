@@ -47,7 +47,7 @@ Public Class Professional
         DGP.AddLine(40, 0, obj.Width - 40, 0)
 
         'Top Right corner
-        DGP.AddArc(New Rectangle(obj.Width - 40, 0, 40, 40), 90, 90)
+        DGP.AddArc(New Rectangle(obj.Width - 40, 0, 40, 40), -90, 90)
         DGP.AddLine(obj.Width, 40, obj.Width, obj.Height - 40)
 
         'Bottom Right corner

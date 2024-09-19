@@ -181,6 +181,9 @@
   <data name="clieeeeeent" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\clieeeeeent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="KHIDMA-SUPPORT-FORM" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\KHIDMA-SUPPORT-FORM.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="LOGINNN" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\LOGINNN.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
@@ -202,7 +205,7 @@
   <data name="serchh" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\serchh.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="KHIDMA-SUPPORT-FORM" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\KHIDMA-SUPPORT-FORM.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="KHIDMA-REPSOND-FORM" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\KHIDMA-REPSOND-FORM.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>
