@@ -32,7 +32,7 @@ Namespace My
         
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _
         Protected Overrides Sub OnCreateMainForm()
-            Me.MainForm = Global.khidma.Splach_screen
+            Me.MainForm = Global.khidma.Professional
         End Sub
         
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _
