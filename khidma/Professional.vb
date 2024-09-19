@@ -14,7 +14,7 @@ Public Class Professional
 
     Dim server As String = "localhost"
     Dim username As String = "root"
-    Dim password As String = "root"
+    Dim password As String = ""
     Dim database As String = "khidma"
 
     Private bitmap As Bitmap

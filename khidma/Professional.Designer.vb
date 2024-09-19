@@ -36,18 +36,6 @@ Partial Class Professional
         Me.BTN_SEARCH = New Guna.UI2.WinForms.Guna2CircleButton()
         Me.GPOFESSIONAL = New Guna.UI2.WinForms.Guna2DataGridView()
         Me.Guna2CircleButton1 = New Guna.UI2.WinForms.Guna2CircleButton()
-        Me.id = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.name_ = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.email = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.password_ = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.user_type = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.adresse = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.competences = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.disponibilites = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.date_creation = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.photo = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.profession = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.description = New System.Windows.Forms.DataGridViewTextBoxColumn()
         CType(Me.PICTURE_PRO, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.GPOFESSIONAL, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
@@ -207,7 +195,6 @@ Partial Class Professional
         Me.GPOFESSIONAL.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
         Me.GPOFESSIONAL.ColumnHeadersHeight = 4
         Me.GPOFESSIONAL.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
-        Me.GPOFESSIONAL.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.id, Me.name_, Me.email, Me.password_, Me.user_type, Me.adresse, Me.competences, Me.disponibilites, Me.date_creation, Me.photo, Me.profession, Me.description})
         DataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
         DataGridViewCellStyle3.BackColor = System.Drawing.Color.White
         DataGridViewCellStyle3.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
@@ -263,68 +250,6 @@ Partial Class Professional
         Me.Guna2CircleButton1.Size = New System.Drawing.Size(40, 43)
         Me.Guna2CircleButton1.TabIndex = 14
         '
-        'id
-        '
-        Me.id.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
-        Me.id.HeaderText = "ID"
-        Me.id.Name = "id"
-        Me.id.Width = 22
-        '
-        'name_
-        '
-        Me.name_.HeaderText = "NAME"
-        Me.name_.Name = "name_"
-        '
-        'email
-        '
-        Me.email.HeaderText = "EMAIL"
-        Me.email.Name = "email"
-        '
-        'password_
-        '
-        Me.password_.HeaderText = "PASSWORD"
-        Me.password_.Name = "password_"
-        '
-        'user_type
-        '
-        Me.user_type.HeaderText = "USER_TYPE"
-        Me.user_type.Name = "user_type"
-        '
-        'adresse
-        '
-        Me.adresse.HeaderText = "ADRESSE"
-        Me.adresse.Name = "adresse"
-        '
-        'competences
-        '
-        Me.competences.HeaderText = "Ability"
-        Me.competences.Name = "competences"
-        '
-        'disponibilites
-        '
-        Me.disponibilites.HeaderText = "AVAILABILITY"
-        Me.disponibilites.Name = "disponibilites"
-        '
-        'date_creation
-        '
-        Me.date_creation.HeaderText = "DATE_CREATION"
-        Me.date_creation.Name = "date_creation"
-        '
-        'photo
-        '
-        Me.photo.HeaderText = "PHOTO"
-        Me.photo.Name = "photo"
-        '
-        'profession
-        '
-        Me.profession.HeaderText = "PROFESSION"
-        Me.profession.Name = "profession"
-        '
-        'description
-        '
-        Me.description.HeaderText = "DESCRIPTION"
-        Me.description.Name = "description"
-        '
         'Professional
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -361,16 +286,4 @@ Partial Class Professional
     Friend WithEvents BTN_SEARCH As Guna.UI2.WinForms.Guna2CircleButton
     Friend WithEvents GPOFESSIONAL As Guna.UI2.WinForms.Guna2DataGridView
     Friend WithEvents Guna2CircleButton1 As Guna.UI2.WinForms.Guna2CircleButton
-    Friend WithEvents id As DataGridViewTextBoxColumn
-    Friend WithEvents name_ As DataGridViewTextBoxColumn
-    Friend WithEvents email As DataGridViewTextBoxColumn
-    Friend WithEvents password_ As DataGridViewTextBoxColumn
-    Friend WithEvents user_type As DataGridViewTextBoxColumn
-    Friend WithEvents adresse As DataGridViewTextBoxColumn
-    Friend WithEvents competences As DataGridViewTextBoxColumn
-    Friend WithEvents disponibilites As DataGridViewTextBoxColumn
-    Friend WithEvents date_creation As DataGridViewTextBoxColumn
-    Friend WithEvents photo As DataGridViewTextBoxColumn
-    Friend WithEvents profession As DataGridViewTextBoxColumn
-    Friend WithEvents description As DataGridViewTextBoxColumn
 End Class
