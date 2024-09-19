@@ -14,7 +14,7 @@ Public Class Professional
 
     Dim server As String = "localhost"
     Dim username As String = "root"
-    Dim password As String = "root"
+    Dim password As String = ""
     Dim database As String = "khidma"
 
     Private bitmap As Bitmap
@@ -31,10 +31,33 @@ Public Class Professional
         con.Close()
     End Sub
     Private Sub Professional_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        rounderCorners(Me)
         ConnectTo()
     End Sub
     Private Sub Guna2CircleButton1_Click(sender As Object, e As EventArgs) Handles Guna2CircleButton1.Click
         Dashboard.Show()
         Me.Close()
+    End Sub
+    Private Sub rounderCorners(obj As Form)
+        Dim DGP As New Drawing2D.GraphicsPath
+        DGP.StartFigure()
+
+        'Top Left corner
+        DGP.AddArc(New Rectangle(0, 0, 40, 40), 180, 90)
+        DGP.AddLine(40, 0, obj.Width - 40, 0)
+
+        'Top Right corner
+        DGP.AddArc(New Rectangle(obj.Width - 40, 0, 40, 40), 90, 90)
+        DGP.AddLine(obj.Width, 40, obj.Width, obj.Height - 40)
+
+        'Bottom Right corner
+        DGP.AddArc(New Rectangle(obj.Width - 40, obj.Height - 40, 40, 40), 0, 90)
+        DGP.AddLine(obj.Width - 40, obj.Height, 40, obj.Height)
+
+        'Bottom Left corner
+        DGP.AddArc(New Rectangle(0, obj.Height - 40, 40, 40), 90, 90)
+        DGP.CloseFigure()
+
+        obj.Region = New Region(DGP)
     End Sub
 End Class

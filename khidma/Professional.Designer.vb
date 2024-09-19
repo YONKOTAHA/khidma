@@ -36,18 +36,7 @@ Partial Class Professional
         Me.BTN_SEARCH = New Guna.UI2.WinForms.Guna2CircleButton()
         Me.GPOFESSIONAL = New Guna.UI2.WinForms.Guna2DataGridView()
         Me.Guna2CircleButton1 = New Guna.UI2.WinForms.Guna2CircleButton()
-        Me.id = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.name_ = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.email = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.password_ = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.user_type = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.adresse = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.competences = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.disponibilites = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.date_creation = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.photo = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.profession = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.description = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.BTN_CLOSE_PRO = New Guna.UI2.WinForms.Guna2CircleButton()
         CType(Me.PICTURE_PRO, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.GPOFESSIONAL, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
@@ -63,7 +52,7 @@ Partial Class Professional
         Me.CID_PRO.Font = New System.Drawing.Font("Segoe UI", 10.0!)
         Me.CID_PRO.ForeColor = System.Drawing.Color.FromArgb(CType(CType(68, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(112, Byte), Integer))
         Me.CID_PRO.ItemHeight = 30
-        Me.CID_PRO.Location = New System.Drawing.Point(33, 258)
+        Me.CID_PRO.Location = New System.Drawing.Point(33, 298)
         Me.CID_PRO.Name = "CID_PRO"
         Me.CID_PRO.Size = New System.Drawing.Size(145, 36)
         Me.CID_PRO.TabIndex = 1
@@ -72,7 +61,7 @@ Partial Class Professional
         '
         Me.PICTURE_PRO.BackColor = System.Drawing.Color.Transparent
         Me.PICTURE_PRO.ImageRotate = 0!
-        Me.PICTURE_PRO.Location = New System.Drawing.Point(46, 102)
+        Me.PICTURE_PRO.Location = New System.Drawing.Point(46, 142)
         Me.PICTURE_PRO.Name = "PICTURE_PRO"
         Me.PICTURE_PRO.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.PICTURE_PRO.Size = New System.Drawing.Size(120, 120)
@@ -92,7 +81,7 @@ Partial Class Professional
         Me.TNAME_P.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.TNAME_P.Font = New System.Drawing.Font("Segoe UI", 9.0!)
         Me.TNAME_P.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.TNAME_P.Location = New System.Drawing.Point(33, 322)
+        Me.TNAME_P.Location = New System.Drawing.Point(33, 362)
         Me.TNAME_P.Name = "TNAME_P"
         Me.TNAME_P.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
         Me.TNAME_P.PlaceholderText = ""
@@ -113,7 +102,7 @@ Partial Class Professional
         Me.BTN_BLOCK.ForeColor = System.Drawing.Color.White
         Me.BTN_BLOCK.Image = Global.khidma.My.Resources.Resources.Untitled_1yg
         Me.BTN_BLOCK.ImageSize = New System.Drawing.Size(40, 40)
-        Me.BTN_BLOCK.Location = New System.Drawing.Point(146, 437)
+        Me.BTN_BLOCK.Location = New System.Drawing.Point(146, 477)
         Me.BTN_BLOCK.Name = "BTN_BLOCK"
         Me.BTN_BLOCK.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.BTN_BLOCK.Size = New System.Drawing.Size(40, 43)
@@ -132,7 +121,7 @@ Partial Class Professional
         Me.BTN_DELETE.ForeColor = System.Drawing.Color.White
         Me.BTN_DELETE.Image = Global.khidma.My.Resources.Resources.Untitled_1sgregzr
         Me.BTN_DELETE.ImageSize = New System.Drawing.Size(27, 27)
-        Me.BTN_DELETE.Location = New System.Drawing.Point(31, 437)
+        Me.BTN_DELETE.Location = New System.Drawing.Point(31, 477)
         Me.BTN_DELETE.Name = "BTN_DELETE"
         Me.BTN_DELETE.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.BTN_DELETE.Size = New System.Drawing.Size(34, 43)
@@ -149,7 +138,7 @@ Partial Class Professional
         Me.TYPE_P.Font = New System.Drawing.Font("Segoe UI", 10.0!)
         Me.TYPE_P.ForeColor = System.Drawing.Color.FromArgb(CType(CType(68, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(112, Byte), Integer))
         Me.TYPE_P.ItemHeight = 30
-        Me.TYPE_P.Location = New System.Drawing.Point(33, 386)
+        Me.TYPE_P.Location = New System.Drawing.Point(33, 426)
         Me.TYPE_P.Name = "TYPE_P"
         Me.TYPE_P.Size = New System.Drawing.Size(145, 36)
         Me.TYPE_P.TabIndex = 1
@@ -167,7 +156,7 @@ Partial Class Professional
         Me.BTN_MODIFY.ForeColor = System.Drawing.Color.White
         Me.BTN_MODIFY.Image = Global.khidma.My.Resources.Resources.ediiit
         Me.BTN_MODIFY.ImageSize = New System.Drawing.Size(32, 32)
-        Me.BTN_MODIFY.Location = New System.Drawing.Point(69, 437)
+        Me.BTN_MODIFY.Location = New System.Drawing.Point(69, 477)
         Me.BTN_MODIFY.Name = "BTN_MODIFY"
         Me.BTN_MODIFY.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.BTN_MODIFY.Size = New System.Drawing.Size(31, 43)
@@ -186,7 +175,7 @@ Partial Class Professional
         Me.BTN_SEARCH.ForeColor = System.Drawing.Color.White
         Me.BTN_SEARCH.Image = Global.khidma.My.Resources.Resources.serchh
         Me.BTN_SEARCH.ImageSize = New System.Drawing.Size(38, 38)
-        Me.BTN_SEARCH.Location = New System.Drawing.Point(108, 438)
+        Me.BTN_SEARCH.Location = New System.Drawing.Point(108, 478)
         Me.BTN_SEARCH.Name = "BTN_SEARCH"
         Me.BTN_SEARCH.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.BTN_SEARCH.Size = New System.Drawing.Size(34, 43)
@@ -207,7 +196,6 @@ Partial Class Professional
         Me.GPOFESSIONAL.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
         Me.GPOFESSIONAL.ColumnHeadersHeight = 4
         Me.GPOFESSIONAL.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
-        Me.GPOFESSIONAL.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.id, Me.name_, Me.email, Me.password_, Me.user_type, Me.adresse, Me.competences, Me.disponibilites, Me.date_creation, Me.photo, Me.profession, Me.description})
         DataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
         DataGridViewCellStyle3.BackColor = System.Drawing.Color.White
         DataGridViewCellStyle3.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
@@ -217,7 +205,7 @@ Partial Class Professional
         DataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
         Me.GPOFESSIONAL.DefaultCellStyle = DataGridViewCellStyle3
         Me.GPOFESSIONAL.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GPOFESSIONAL.Location = New System.Drawing.Point(242, 6)
+        Me.GPOFESSIONAL.Location = New System.Drawing.Point(242, 46)
         Me.GPOFESSIONAL.Name = "GPOFESSIONAL"
         Me.GPOFESSIONAL.RowHeadersVisible = False
         Me.GPOFESSIONAL.Size = New System.Drawing.Size(546, 438)
@@ -257,80 +245,38 @@ Partial Class Professional
         Me.Guna2CircleButton1.ForeColor = System.Drawing.Color.White
         Me.Guna2CircleButton1.Image = Global.khidma.My.Resources.Resources.home1
         Me.Guna2CircleButton1.ImageSize = New System.Drawing.Size(30, 30)
-        Me.Guna2CircleButton1.Location = New System.Drawing.Point(748, 448)
+        Me.Guna2CircleButton1.Location = New System.Drawing.Point(748, 488)
         Me.Guna2CircleButton1.Name = "Guna2CircleButton1"
         Me.Guna2CircleButton1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.Guna2CircleButton1.Size = New System.Drawing.Size(40, 43)
         Me.Guna2CircleButton1.TabIndex = 14
         '
-        'id
+        'BTN_CLOSE_PRO
         '
-        Me.id.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
-        Me.id.HeaderText = "ID"
-        Me.id.Name = "id"
-        Me.id.Width = 22
-        '
-        'name_
-        '
-        Me.name_.HeaderText = "NAME"
-        Me.name_.Name = "name_"
-        '
-        'email
-        '
-        Me.email.HeaderText = "EMAIL"
-        Me.email.Name = "email"
-        '
-        'password_
-        '
-        Me.password_.HeaderText = "PASSWORD"
-        Me.password_.Name = "password_"
-        '
-        'user_type
-        '
-        Me.user_type.HeaderText = "USER_TYPE"
-        Me.user_type.Name = "user_type"
-        '
-        'adresse
-        '
-        Me.adresse.HeaderText = "ADRESSE"
-        Me.adresse.Name = "adresse"
-        '
-        'competences
-        '
-        Me.competences.HeaderText = "Ability"
-        Me.competences.Name = "competences"
-        '
-        'disponibilites
-        '
-        Me.disponibilites.HeaderText = "AVAILABILITY"
-        Me.disponibilites.Name = "disponibilites"
-        '
-        'date_creation
-        '
-        Me.date_creation.HeaderText = "DATE_CREATION"
-        Me.date_creation.Name = "date_creation"
-        '
-        'photo
-        '
-        Me.photo.HeaderText = "PHOTO"
-        Me.photo.Name = "photo"
-        '
-        'profession
-        '
-        Me.profession.HeaderText = "PROFESSION"
-        Me.profession.Name = "profession"
-        '
-        'description
-        '
-        Me.description.HeaderText = "DESCRIPTION"
-        Me.description.Name = "description"
+        Me.BTN_CLOSE_PRO.BackColor = System.Drawing.Color.Transparent
+        Me.BTN_CLOSE_PRO.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BTN_CLOSE_PRO.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.BTN_CLOSE_PRO.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.BTN_CLOSE_PRO.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.BTN_CLOSE_PRO.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.BTN_CLOSE_PRO.FillColor = System.Drawing.Color.Transparent
+        Me.BTN_CLOSE_PRO.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.BTN_CLOSE_PRO.ForeColor = System.Drawing.Color.White
+        Me.BTN_CLOSE_PRO.Image = Global.khidma.My.Resources.Resources.CLOSE_BLACK
+        Me.BTN_CLOSE_PRO.ImageSize = New System.Drawing.Size(25, 25)
+        Me.BTN_CLOSE_PRO.Location = New System.Drawing.Point(764, 5)
+        Me.BTN_CLOSE_PRO.Name = "BTN_CLOSE_PRO"
+        Me.BTN_CLOSE_PRO.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
+        Me.BTN_CLOSE_PRO.Size = New System.Drawing.Size(40, 31)
+        Me.BTN_CLOSE_PRO.TabIndex = 15
         '
         'Professional
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.BackgroundImage = Global.khidma.My.Resources.Resources.PROOOFFFF
-        Me.ClientSize = New System.Drawing.Size(800, 492)
+        Me.BackgroundImage = Global.khidma.My.Resources.Resources.KHIDMA_PROFESSIONAL_FORM
+        Me.ClientSize = New System.Drawing.Size(816, 531)
+        Me.Controls.Add(Me.BTN_CLOSE_PRO)
         Me.Controls.Add(Me.Guna2CircleButton1)
         Me.Controls.Add(Me.GPOFESSIONAL)
         Me.Controls.Add(Me.BTN_MODIFY)
@@ -341,6 +287,7 @@ Partial Class Professional
         Me.Controls.Add(Me.PICTURE_PRO)
         Me.Controls.Add(Me.TYPE_P)
         Me.Controls.Add(Me.CID_PRO)
+        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.MinimizeBox = False
         Me.Name = "Professional"
@@ -361,16 +308,5 @@ Partial Class Professional
     Friend WithEvents BTN_SEARCH As Guna.UI2.WinForms.Guna2CircleButton
     Friend WithEvents GPOFESSIONAL As Guna.UI2.WinForms.Guna2DataGridView
     Friend WithEvents Guna2CircleButton1 As Guna.UI2.WinForms.Guna2CircleButton
-    Friend WithEvents id As DataGridViewTextBoxColumn
-    Friend WithEvents name_ As DataGridViewTextBoxColumn
-    Friend WithEvents email As DataGridViewTextBoxColumn
-    Friend WithEvents password_ As DataGridViewTextBoxColumn
-    Friend WithEvents user_type As DataGridViewTextBoxColumn
-    Friend WithEvents adresse As DataGridViewTextBoxColumn
-    Friend WithEvents competences As DataGridViewTextBoxColumn
-    Friend WithEvents disponibilites As DataGridViewTextBoxColumn
-    Friend WithEvents date_creation As DataGridViewTextBoxColumn
-    Friend WithEvents photo As DataGridViewTextBoxColumn
-    Friend WithEvents profession As DataGridViewTextBoxColumn
-    Friend WithEvents description As DataGridViewTextBoxColumn
+    Friend WithEvents BTN_CLOSE_PRO As Guna.UI2.WinForms.Guna2CircleButton
 End Class

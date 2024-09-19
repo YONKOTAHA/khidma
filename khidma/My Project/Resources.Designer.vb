@@ -103,6 +103,26 @@ Namespace My.Resources
         '''<summary>
         '''  Looks up a localized resource of type System.Drawing.Bitmap.
         '''</summary>
+        Friend ReadOnly Property CLOSE_BLACK() As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = ResourceManager.GetObject("CLOSE-BLACK", resourceCulture)
+                Return CType(obj,System.Drawing.Bitmap)
+            End Get
+        End Property
+        
+        '''<summary>
+        '''  Looks up a localized resource of type System.Drawing.Bitmap.
+        '''</summary>
+        Friend ReadOnly Property CLOSE_White() As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = ResourceManager.GetObject("CLOSE-White", resourceCulture)
+                Return CType(obj,System.Drawing.Bitmap)
+            End Get
+        End Property
+        
+        '''<summary>
+        '''  Looks up a localized resource of type System.Drawing.Bitmap.
+        '''</summary>
         Friend ReadOnly Property DASHBOARD() As System.Drawing.Bitmap
             Get
                 Dim obj As Object = ResourceManager.GetObject("DASHBOARD", resourceCulture)
@@ -156,6 +176,46 @@ Namespace My.Resources
         Friend ReadOnly Property home1() As System.Drawing.Bitmap
             Get
                 Dim obj As Object = ResourceManager.GetObject("home1", resourceCulture)
+                Return CType(obj,System.Drawing.Bitmap)
+            End Get
+        End Property
+        
+        '''<summary>
+        '''  Looks up a localized resource of type System.Drawing.Bitmap.
+        '''</summary>
+        Friend ReadOnly Property KHIDAM_LOGIN_FORM() As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = ResourceManager.GetObject("KHIDAM-LOGIN-FORM", resourceCulture)
+                Return CType(obj,System.Drawing.Bitmap)
+            End Get
+        End Property
+        
+        '''<summary>
+        '''  Looks up a localized resource of type System.Drawing.Bitmap.
+        '''</summary>
+        Friend ReadOnly Property KHIDMA_CLIENT_FORM() As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = ResourceManager.GetObject("KHIDMA-CLIENT-FORM", resourceCulture)
+                Return CType(obj,System.Drawing.Bitmap)
+            End Get
+        End Property
+        
+        '''<summary>
+        '''  Looks up a localized resource of type System.Drawing.Bitmap.
+        '''</summary>
+        Friend ReadOnly Property KHIDMA_PROFESSIONAL_FORM() As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = ResourceManager.GetObject("KHIDMA-PROFESSIONAL-FORM", resourceCulture)
+                Return CType(obj,System.Drawing.Bitmap)
+            End Get
+        End Property
+        
+        '''<summary>
+        '''  Looks up a localized resource of type System.Drawing.Bitmap.
+        '''</summary>
+        Friend ReadOnly Property KHIDMA_SUPPORT_FORM() As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = ResourceManager.GetObject("KHIDMA-SUPPORT-FORM", resourceCulture)
                 Return CType(obj,System.Drawing.Bitmap)
             End Get
         End Property

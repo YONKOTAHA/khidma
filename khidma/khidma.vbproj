@@ -181,12 +181,6 @@
     <Compile Include="Professional.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Register.Designer.vb">
-      <DependentUpon>Register.vb</DependentUpon>
-    </Compile>
-    <Compile Include="Register.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="Splach_screen.Designer.vb">
       <DependentUpon>Splach_screen.vb</DependentUpon>
     </Compile>
@@ -310,6 +304,12 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="ICON.ico" />
+    <None Include="Resources\KHIDMA-SUPPORT-FORM.png" />
+    <None Include="Resources\KHIDMA-CLIENT-FORM1.png" />
+    <None Include="Resources\CLOSE-BLACK.png" />
+    <None Include="Resources\KHIDMA-PROFESSIONAL-FORM1.png" />
+    <None Include="Resources\CLOSE-White.png" />
+    <None Include="Resources\KHIDAM-LOGIN-FORM1.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
 </Project>

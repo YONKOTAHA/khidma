@@ -36,6 +36,7 @@ Partial Class Client
         Me.TYPE_CLIENT = New Guna.UI2.WinForms.Guna2ComboBox()
         Me.CID_CLIENT = New Guna.UI2.WinForms.Guna2ComboBox()
         Me.Guna2CircleButton1 = New Guna.UI2.WinForms.Guna2CircleButton()
+        Me.BTN_CLOSE_CLT = New Guna.UI2.WinForms.Guna2CircleButton()
         CType(Me.GCLIENT, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PICTURE_CLIENT, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
@@ -64,7 +65,7 @@ Partial Class Client
         DataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
         Me.GCLIENT.DefaultCellStyle = DataGridViewCellStyle3
         Me.GCLIENT.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GCLIENT.Location = New System.Drawing.Point(245, 6)
+        Me.GCLIENT.Location = New System.Drawing.Point(245, 46)
         Me.GCLIENT.Name = "GCLIENT"
         Me.GCLIENT.RowHeadersVisible = False
         Me.GCLIENT.Size = New System.Drawing.Size(544, 438)
@@ -104,7 +105,7 @@ Partial Class Client
         Me.BTN_MODIFY.ForeColor = System.Drawing.Color.White
         Me.BTN_MODIFY.Image = Global.khidma.My.Resources.Resources.ediiit
         Me.BTN_MODIFY.ImageSize = New System.Drawing.Size(32, 32)
-        Me.BTN_MODIFY.Location = New System.Drawing.Point(69, 437)
+        Me.BTN_MODIFY.Location = New System.Drawing.Point(69, 477)
         Me.BTN_MODIFY.Name = "BTN_MODIFY"
         Me.BTN_MODIFY.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.BTN_MODIFY.Size = New System.Drawing.Size(31, 43)
@@ -123,7 +124,7 @@ Partial Class Client
         Me.BTN_DELETE.ForeColor = System.Drawing.Color.White
         Me.BTN_DELETE.Image = Global.khidma.My.Resources.Resources.Untitled_1sgregzr
         Me.BTN_DELETE.ImageSize = New System.Drawing.Size(27, 27)
-        Me.BTN_DELETE.Location = New System.Drawing.Point(31, 437)
+        Me.BTN_DELETE.Location = New System.Drawing.Point(31, 477)
         Me.BTN_DELETE.Name = "BTN_DELETE"
         Me.BTN_DELETE.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.BTN_DELETE.Size = New System.Drawing.Size(34, 43)
@@ -142,7 +143,7 @@ Partial Class Client
         Me.BTN_SEARCH.ForeColor = System.Drawing.Color.White
         Me.BTN_SEARCH.Image = Global.khidma.My.Resources.Resources.serchh
         Me.BTN_SEARCH.ImageSize = New System.Drawing.Size(38, 38)
-        Me.BTN_SEARCH.Location = New System.Drawing.Point(108, 438)
+        Me.BTN_SEARCH.Location = New System.Drawing.Point(108, 478)
         Me.BTN_SEARCH.Name = "BTN_SEARCH"
         Me.BTN_SEARCH.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.BTN_SEARCH.Size = New System.Drawing.Size(34, 43)
@@ -161,7 +162,7 @@ Partial Class Client
         Me.BTN_BLOCK.ForeColor = System.Drawing.Color.White
         Me.BTN_BLOCK.Image = Global.khidma.My.Resources.Resources.Untitled_1yg
         Me.BTN_BLOCK.ImageSize = New System.Drawing.Size(40, 40)
-        Me.BTN_BLOCK.Location = New System.Drawing.Point(146, 437)
+        Me.BTN_BLOCK.Location = New System.Drawing.Point(146, 477)
         Me.BTN_BLOCK.Name = "BTN_BLOCK"
         Me.BTN_BLOCK.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.BTN_BLOCK.Size = New System.Drawing.Size(40, 43)
@@ -180,7 +181,7 @@ Partial Class Client
         Me.TNAME_C.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.TNAME_C.Font = New System.Drawing.Font("Segoe UI", 9.0!)
         Me.TNAME_C.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.TNAME_C.Location = New System.Drawing.Point(33, 322)
+        Me.TNAME_C.Location = New System.Drawing.Point(33, 362)
         Me.TNAME_C.Name = "TNAME_C"
         Me.TNAME_C.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
         Me.TNAME_C.PlaceholderText = ""
@@ -192,7 +193,7 @@ Partial Class Client
         '
         Me.PICTURE_CLIENT.BackColor = System.Drawing.Color.Transparent
         Me.PICTURE_CLIENT.ImageRotate = 0!
-        Me.PICTURE_CLIENT.Location = New System.Drawing.Point(46, 102)
+        Me.PICTURE_CLIENT.Location = New System.Drawing.Point(46, 142)
         Me.PICTURE_CLIENT.Name = "PICTURE_CLIENT"
         Me.PICTURE_CLIENT.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.PICTURE_CLIENT.Size = New System.Drawing.Size(120, 120)
@@ -210,7 +211,7 @@ Partial Class Client
         Me.TYPE_CLIENT.Font = New System.Drawing.Font("Segoe UI", 10.0!)
         Me.TYPE_CLIENT.ForeColor = System.Drawing.Color.FromArgb(CType(CType(68, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(112, Byte), Integer))
         Me.TYPE_CLIENT.ItemHeight = 30
-        Me.TYPE_CLIENT.Location = New System.Drawing.Point(33, 386)
+        Me.TYPE_CLIENT.Location = New System.Drawing.Point(33, 426)
         Me.TYPE_CLIENT.Name = "TYPE_CLIENT"
         Me.TYPE_CLIENT.Size = New System.Drawing.Size(145, 36)
         Me.TYPE_CLIENT.TabIndex = 6
@@ -226,7 +227,7 @@ Partial Class Client
         Me.CID_CLIENT.Font = New System.Drawing.Font("Segoe UI", 10.0!)
         Me.CID_CLIENT.ForeColor = System.Drawing.Color.FromArgb(CType(CType(68, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(112, Byte), Integer))
         Me.CID_CLIENT.ItemHeight = 30
-        Me.CID_CLIENT.Location = New System.Drawing.Point(33, 258)
+        Me.CID_CLIENT.Location = New System.Drawing.Point(33, 298)
         Me.CID_CLIENT.Name = "CID_CLIENT"
         Me.CID_CLIENT.Size = New System.Drawing.Size(145, 36)
         Me.CID_CLIENT.TabIndex = 7
@@ -244,18 +245,38 @@ Partial Class Client
         Me.Guna2CircleButton1.ForeColor = System.Drawing.Color.White
         Me.Guna2CircleButton1.Image = Global.khidma.My.Resources.Resources.home1
         Me.Guna2CircleButton1.ImageSize = New System.Drawing.Size(30, 30)
-        Me.Guna2CircleButton1.Location = New System.Drawing.Point(748, 448)
+        Me.Guna2CircleButton1.Location = New System.Drawing.Point(748, 488)
         Me.Guna2CircleButton1.Name = "Guna2CircleButton1"
         Me.Guna2CircleButton1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.Guna2CircleButton1.Size = New System.Drawing.Size(40, 43)
         Me.Guna2CircleButton1.TabIndex = 13
         '
+        'BTN_CLOSE_CLT
+        '
+        Me.BTN_CLOSE_CLT.BackColor = System.Drawing.Color.Transparent
+        Me.BTN_CLOSE_CLT.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BTN_CLOSE_CLT.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.BTN_CLOSE_CLT.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.BTN_CLOSE_CLT.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.BTN_CLOSE_CLT.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.BTN_CLOSE_CLT.FillColor = System.Drawing.Color.Transparent
+        Me.BTN_CLOSE_CLT.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.BTN_CLOSE_CLT.ForeColor = System.Drawing.Color.White
+        Me.BTN_CLOSE_CLT.Image = Global.khidma.My.Resources.Resources.CLOSE_BLACK
+        Me.BTN_CLOSE_CLT.ImageSize = New System.Drawing.Size(25, 25)
+        Me.BTN_CLOSE_CLT.Location = New System.Drawing.Point(764, 5)
+        Me.BTN_CLOSE_CLT.Name = "BTN_CLOSE_CLT"
+        Me.BTN_CLOSE_CLT.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
+        Me.BTN_CLOSE_CLT.Size = New System.Drawing.Size(40, 31)
+        Me.BTN_CLOSE_CLT.TabIndex = 16
+        '
         'Client
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.BackgroundImage = Global.khidma.My.Resources.Resources.clieeeeeent
-        Me.ClientSize = New System.Drawing.Size(800, 492)
+        Me.BackgroundImage = Global.khidma.My.Resources.Resources.KHIDMA_CLIENT_FORM
+        Me.ClientSize = New System.Drawing.Size(816, 531)
+        Me.Controls.Add(Me.BTN_CLOSE_CLT)
         Me.Controls.Add(Me.GCLIENT)
         Me.Controls.Add(Me.BTN_MODIFY)
         Me.Controls.Add(Me.BTN_DELETE)
@@ -266,6 +287,7 @@ Partial Class Client
         Me.Controls.Add(Me.PICTURE_CLIENT)
         Me.Controls.Add(Me.TYPE_CLIENT)
         Me.Controls.Add(Me.CID_CLIENT)
+        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.Name = "Client"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
@@ -286,4 +308,5 @@ Partial Class Client
     Friend WithEvents TYPE_CLIENT As Guna.UI2.WinForms.Guna2ComboBox
     Friend WithEvents CID_CLIENT As Guna.UI2.WinForms.Guna2ComboBox
     Friend WithEvents Guna2CircleButton1 As Guna.UI2.WinForms.Guna2CircleButton
+    Friend WithEvents BTN_CLOSE_CLT As Guna.UI2.WinForms.Guna2CircleButton
 End Class

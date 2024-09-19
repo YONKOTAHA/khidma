@@ -31,6 +31,7 @@ Partial Class Support
         Me.BTN_RESPOND = New Guna.UI2.WinForms.Guna2Button()
         Me.GSUPPORT = New Guna.UI2.WinForms.Guna2DataGridView()
         Me.Guna2CircleButton1 = New Guna.UI2.WinForms.Guna2CircleButton()
+        Me.BTN_CLOSE_CLT = New Guna.UI2.WinForms.Guna2CircleButton()
         CType(Me.GSUPPORT, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
@@ -45,7 +46,7 @@ Partial Class Support
         Me.CID_CLIENT.Font = New System.Drawing.Font("Segoe UI", 10.0!)
         Me.CID_CLIENT.ForeColor = System.Drawing.Color.FromArgb(CType(CType(68, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(112, Byte), Integer))
         Me.CID_CLIENT.ItemHeight = 30
-        Me.CID_CLIENT.Location = New System.Drawing.Point(34, 137)
+        Me.CID_CLIENT.Location = New System.Drawing.Point(34, 178)
         Me.CID_CLIENT.Name = "CID_CLIENT"
         Me.CID_CLIENT.Size = New System.Drawing.Size(145, 36)
         Me.CID_CLIENT.TabIndex = 8
@@ -62,7 +63,7 @@ Partial Class Support
         Me.MESSAGE_SUPPORT.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.MESSAGE_SUPPORT.Font = New System.Drawing.Font("Segoe UI", 9.0!)
         Me.MESSAGE_SUPPORT.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.MESSAGE_SUPPORT.Location = New System.Drawing.Point(34, 204)
+        Me.MESSAGE_SUPPORT.Location = New System.Drawing.Point(34, 244)
         Me.MESSAGE_SUPPORT.Name = "MESSAGE_SUPPORT"
         Me.MESSAGE_SUPPORT.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
         Me.MESSAGE_SUPPORT.PlaceholderText = ""
@@ -83,7 +84,7 @@ Partial Class Support
         Me.BTN_RESPOND.ForeColor = System.Drawing.Color.Black
         Me.BTN_RESPOND.Image = Global.khidma.My.Resources.Resources.chat
         Me.BTN_RESPOND.ImageSize = New System.Drawing.Size(22, 22)
-        Me.BTN_RESPOND.Location = New System.Drawing.Point(34, 435)
+        Me.BTN_RESPOND.Location = New System.Drawing.Point(34, 475)
         Me.BTN_RESPOND.Name = "BTN_RESPOND"
         Me.BTN_RESPOND.Size = New System.Drawing.Size(145, 45)
         Me.BTN_RESPOND.TabIndex = 10
@@ -113,7 +114,7 @@ Partial Class Support
         DataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
         Me.GSUPPORT.DefaultCellStyle = DataGridViewCellStyle3
         Me.GSUPPORT.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GSUPPORT.Location = New System.Drawing.Point(242, 6)
+        Me.GSUPPORT.Location = New System.Drawing.Point(242, 46)
         Me.GSUPPORT.Name = "GSUPPORT"
         Me.GSUPPORT.RowHeadersVisible = False
         Me.GSUPPORT.Size = New System.Drawing.Size(547, 434)
@@ -153,24 +154,45 @@ Partial Class Support
         Me.Guna2CircleButton1.ForeColor = System.Drawing.Color.White
         Me.Guna2CircleButton1.Image = Global.khidma.My.Resources.Resources.home1
         Me.Guna2CircleButton1.ImageSize = New System.Drawing.Size(30, 30)
-        Me.Guna2CircleButton1.Location = New System.Drawing.Point(748, 448)
+        Me.Guna2CircleButton1.Location = New System.Drawing.Point(748, 488)
         Me.Guna2CircleButton1.Name = "Guna2CircleButton1"
         Me.Guna2CircleButton1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.Guna2CircleButton1.Size = New System.Drawing.Size(40, 43)
         Me.Guna2CircleButton1.TabIndex = 14
+        '
+        'BTN_CLOSE_CLT
+        '
+        Me.BTN_CLOSE_CLT.BackColor = System.Drawing.Color.Transparent
+        Me.BTN_CLOSE_CLT.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BTN_CLOSE_CLT.DisabledState.BorderColor = System.Drawing.Color.DarkGray
+        Me.BTN_CLOSE_CLT.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
+        Me.BTN_CLOSE_CLT.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
+        Me.BTN_CLOSE_CLT.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
+        Me.BTN_CLOSE_CLT.FillColor = System.Drawing.Color.Transparent
+        Me.BTN_CLOSE_CLT.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.BTN_CLOSE_CLT.ForeColor = System.Drawing.Color.White
+        Me.BTN_CLOSE_CLT.Image = Global.khidma.My.Resources.Resources.CLOSE_BLACK
+        Me.BTN_CLOSE_CLT.ImageSize = New System.Drawing.Size(25, 25)
+        Me.BTN_CLOSE_CLT.Location = New System.Drawing.Point(764, 5)
+        Me.BTN_CLOSE_CLT.Name = "BTN_CLOSE_CLT"
+        Me.BTN_CLOSE_CLT.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
+        Me.BTN_CLOSE_CLT.Size = New System.Drawing.Size(40, 31)
+        Me.BTN_CLOSE_CLT.TabIndex = 17
         '
         'Support
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.Color.Black
-        Me.BackgroundImage = Global.khidma.My.Resources.Resources.support
-        Me.ClientSize = New System.Drawing.Size(800, 492)
+        Me.BackgroundImage = Global.khidma.My.Resources.Resources.KHIDMA_SUPPORT_FORM
+        Me.ClientSize = New System.Drawing.Size(816, 531)
+        Me.Controls.Add(Me.BTN_CLOSE_CLT)
         Me.Controls.Add(Me.Guna2CircleButton1)
         Me.Controls.Add(Me.GSUPPORT)
         Me.Controls.Add(Me.BTN_RESPOND)
         Me.Controls.Add(Me.MESSAGE_SUPPORT)
         Me.Controls.Add(Me.CID_CLIENT)
+        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.Name = "Support"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
@@ -185,4 +207,5 @@ Partial Class Support
     Friend WithEvents BTN_RESPOND As Guna.UI2.WinForms.Guna2Button
     Friend WithEvents GSUPPORT As Guna.UI2.WinForms.Guna2DataGridView
     Friend WithEvents Guna2CircleButton1 As Guna.UI2.WinForms.Guna2CircleButton
+    Friend WithEvents BTN_CLOSE_CLT As Guna.UI2.WinForms.Guna2CircleButton
 End Class
