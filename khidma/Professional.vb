@@ -3,6 +3,7 @@ Imports Microsoft.VisualBasic.ApplicationServices
 Imports Microsoft.Win32
 Imports System.Drawing.Image
 Imports System.IO
+Imports Mysqlx.XDevAPI
 
 Public Class Professional
 
@@ -23,7 +24,7 @@ Public Class Professional
             + "password =" + password + ";" + "database =" + database
         con.Open()
         sqlcmd.Connection = con
-        sqlcmd.CommandText = "SELECT * From khidma.users"
+        sqlcmd.CommandText = "SELECT * From khidma.users WHERE user_type = 'professionnel'"
         sql_r = sqlcmd.ExecuteReader
         sql_table.Load(sql_r)
         GPOFESSIONAL.DataSource = sql_table
@@ -31,8 +32,8 @@ Public Class Professional
         con.Close()
     End Sub
     Private Sub Professional_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        rounderCorners(Me)
         ConnectTo()
+        rounderCorners(Me)
     End Sub
     Private Sub Guna2CircleButton1_Click(sender As Object, e As EventArgs) Handles Guna2CircleButton1.Click
         Dashboard.Show()
@@ -59,5 +60,13 @@ Public Class Professional
         DGP.CloseFigure()
 
         obj.Region = New Region(DGP)
+    End Sub
+
+    Private Sub GPOFESSIONAL_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles GPOFESSIONAL.CellContentClick
+        Dim ligneencours As Integer
+        ligneencours = GPOFESSIONAL.CurrentRow.Index
+        CID_PRO.Text = GPOFESSIONAL.Item(0, ligneencours).Value
+        TNAME_P.Text = GPOFESSIONAL.Item(1, ligneencours).Value
+        TYPE_P.Text = GPOFESSIONAL.Item(4, ligneencours).Value
     End Sub
 End Class

@@ -39,7 +39,8 @@ Partial Class REPLY
         Me.MESSAGE_REPLY.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
         Me.MESSAGE_REPLY.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
         Me.MESSAGE_REPLY.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.MESSAGE_REPLY.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.MESSAGE_REPLY.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.MESSAGE_REPLY.ForeColor = System.Drawing.Color.Black
         Me.MESSAGE_REPLY.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.MESSAGE_REPLY.Location = New System.Drawing.Point(55, 265)
         Me.MESSAGE_REPLY.Name = "MESSAGE_REPLY"

@@ -49,8 +49,8 @@ Partial Class Professional
         Me.CID_PRO.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.CID_PRO.FocusedColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.CID_PRO.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.CID_PRO.Font = New System.Drawing.Font("Segoe UI", 10.0!)
-        Me.CID_PRO.ForeColor = System.Drawing.Color.FromArgb(CType(CType(68, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(112, Byte), Integer))
+        Me.CID_PRO.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CID_PRO.ForeColor = System.Drawing.Color.Black
         Me.CID_PRO.ItemHeight = 30
         Me.CID_PRO.Location = New System.Drawing.Point(33, 298)
         Me.CID_PRO.Name = "CID_PRO"
@@ -60,8 +60,11 @@ Partial Class Professional
         'PICTURE_PRO
         '
         Me.PICTURE_PRO.BackColor = System.Drawing.Color.Transparent
+        Me.PICTURE_PRO.BackgroundImage = Global.khidma.My.Resources.Resources.user__2_
+        Me.PICTURE_PRO.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.PICTURE_PRO.FillColor = System.Drawing.Color.Transparent
         Me.PICTURE_PRO.ImageRotate = 0!
-        Me.PICTURE_PRO.Location = New System.Drawing.Point(46, 142)
+        Me.PICTURE_PRO.Location = New System.Drawing.Point(47, 143)
         Me.PICTURE_PRO.Name = "PICTURE_PRO"
         Me.PICTURE_PRO.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
         Me.PICTURE_PRO.Size = New System.Drawing.Size(120, 120)
@@ -79,9 +82,11 @@ Partial Class Professional
         Me.TNAME_P.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
         Me.TNAME_P.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
         Me.TNAME_P.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.TNAME_P.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.TNAME_P.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TNAME_P.ForeColor = System.Drawing.Color.Black
         Me.TNAME_P.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.TNAME_P.Location = New System.Drawing.Point(33, 362)
+        Me.TNAME_P.Margin = New System.Windows.Forms.Padding(4, 4, 4, 4)
         Me.TNAME_P.Name = "TNAME_P"
         Me.TNAME_P.PasswordChar = Global.Microsoft.VisualBasic.ChrW(0)
         Me.TNAME_P.PlaceholderText = ""
@@ -135,8 +140,8 @@ Partial Class Professional
         Me.TYPE_P.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.TYPE_P.FocusedColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.TYPE_P.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.TYPE_P.Font = New System.Drawing.Font("Segoe UI", 10.0!)
-        Me.TYPE_P.ForeColor = System.Drawing.Color.FromArgb(CType(CType(68, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(112, Byte), Integer))
+        Me.TYPE_P.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TYPE_P.ForeColor = System.Drawing.Color.Black
         Me.TYPE_P.ItemHeight = 30
         Me.TYPE_P.Location = New System.Drawing.Point(33, 426)
         Me.TYPE_P.Name = "TYPE_P"
@@ -184,13 +189,14 @@ Partial Class Professional
         'GPOFESSIONAL
         '
         DataGridViewCellStyle1.BackColor = System.Drawing.Color.White
+        DataGridViewCellStyle1.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black
         Me.GPOFESSIONAL.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
-        Me.GPOFESSIONAL.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         DataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(255, Byte), Integer))
-        DataGridViewCellStyle2.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle2.BackColor = System.Drawing.Color.Black
+        DataGridViewCellStyle2.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         DataGridViewCellStyle2.ForeColor = System.Drawing.Color.White
-        DataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.GrayText
         DataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText
         DataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
         Me.GPOFESSIONAL.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
@@ -198,14 +204,14 @@ Partial Class Professional
         Me.GPOFESSIONAL.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
         DataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
         DataGridViewCellStyle3.BackColor = System.Drawing.Color.White
-        DataGridViewCellStyle3.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        DataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
+        DataGridViewCellStyle3.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black
         DataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
         DataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
         DataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
         Me.GPOFESSIONAL.DefaultCellStyle = DataGridViewCellStyle3
         Me.GPOFESSIONAL.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GPOFESSIONAL.Location = New System.Drawing.Point(242, 46)
+        Me.GPOFESSIONAL.Location = New System.Drawing.Point(243, 46)
         Me.GPOFESSIONAL.Name = "GPOFESSIONAL"
         Me.GPOFESSIONAL.RowHeadersVisible = False
         Me.GPOFESSIONAL.Size = New System.Drawing.Size(546, 438)

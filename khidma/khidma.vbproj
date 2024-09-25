@@ -314,6 +314,8 @@
   <ItemGroup>
     <Content Include="ICON.ico" />
     <Content Include="KHIDMA-ICON.ico" />
+    <None Include="Resources\user %282%29.png" />
+    <None Include="Resources\user.png" />
     <None Include="Resources\KHIDMA-REPSOND-FORM.png" />
     <None Include="Resources\KHIDMA-SUPPORT-FORM.png" />
     <None Include="Resources\KHIDMA-CLIENT-FORM1.png" />

@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Client
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,77 +20,78 @@ Partial Class Client
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Dim DataGridViewCellStyle1 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
         Dim DataGridViewCellStyle2 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
         Dim DataGridViewCellStyle3 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Client))
-        Me.GCLIENT = New Guna.UI2.WinForms.Guna2DataGridView()
+        Me.GCLIENTT = New Guna.UI2.WinForms.Guna2DataGridView()
         Me.BTN_MODIFY = New Guna.UI2.WinForms.Guna2CircleButton()
         Me.BTN_DELETE = New Guna.UI2.WinForms.Guna2CircleButton()
         Me.BTN_SEARCH = New Guna.UI2.WinForms.Guna2CircleButton()
         Me.BTN_BLOCK = New Guna.UI2.WinForms.Guna2CircleButton()
         Me.TNAME_C = New Guna.UI2.WinForms.Guna2TextBox()
-        Me.PICTURE_CLIENT = New Guna.UI2.WinForms.Guna2CirclePictureBox()
         Me.TYPE_CLIENT = New Guna.UI2.WinForms.Guna2ComboBox()
         Me.CID_CLIENT = New Guna.UI2.WinForms.Guna2ComboBox()
         Me.Guna2CircleButton1 = New Guna.UI2.WinForms.Guna2CircleButton()
         Me.BTN_CLOSE_CLT = New Guna.UI2.WinForms.Guna2CircleButton()
-        CType(Me.GCLIENT, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.PICTURE_CLIENT = New Guna.UI2.WinForms.Guna2CirclePictureBox()
+        Me.OpenFileDialog1 = New System.Windows.Forms.OpenFileDialog()
+        CType(Me.GCLIENTT, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.PICTURE_CLIENT, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
-        'GCLIENT
+        'GCLIENTT
         '
         DataGridViewCellStyle1.BackColor = System.Drawing.Color.White
-        Me.GCLIENT.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
-        Me.GCLIENT.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.GCLIENTT.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
         DataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(255, Byte), Integer))
-        DataGridViewCellStyle2.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle2.BackColor = System.Drawing.Color.Black
+        DataGridViewCellStyle2.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         DataGridViewCellStyle2.ForeColor = System.Drawing.Color.White
-        DataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.GrayText
         DataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText
         DataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.GCLIENT.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
-        Me.GCLIENT.ColumnHeadersHeight = 4
-        Me.GCLIENT.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
+        Me.GCLIENTT.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
+        Me.GCLIENTT.ColumnHeadersHeight = 4
+        Me.GCLIENTT.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
+        Me.GCLIENTT.Cursor = System.Windows.Forms.Cursors.Hand
         DataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
         DataGridViewCellStyle3.BackColor = System.Drawing.Color.White
-        DataGridViewCellStyle3.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle3.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         DataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
         DataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
         DataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
         DataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
-        Me.GCLIENT.DefaultCellStyle = DataGridViewCellStyle3
-        Me.GCLIENT.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GCLIENT.Location = New System.Drawing.Point(245, 46)
-        Me.GCLIENT.Name = "GCLIENT"
-        Me.GCLIENT.RowHeadersVisible = False
-        Me.GCLIENT.Size = New System.Drawing.Size(544, 438)
-        Me.GCLIENT.TabIndex = 14
-        Me.GCLIENT.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White
-        Me.GCLIENT.ThemeStyle.AlternatingRowsStyle.Font = Nothing
-        Me.GCLIENT.ThemeStyle.AlternatingRowsStyle.ForeColor = System.Drawing.Color.Empty
-        Me.GCLIENT.ThemeStyle.AlternatingRowsStyle.SelectionBackColor = System.Drawing.Color.Empty
-        Me.GCLIENT.ThemeStyle.AlternatingRowsStyle.SelectionForeColor = System.Drawing.Color.Empty
-        Me.GCLIENT.ThemeStyle.BackColor = System.Drawing.Color.White
-        Me.GCLIENT.ThemeStyle.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GCLIENT.ThemeStyle.HeaderStyle.BackColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GCLIENT.ThemeStyle.HeaderStyle.BorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None
-        Me.GCLIENT.ThemeStyle.HeaderStyle.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.GCLIENT.ThemeStyle.HeaderStyle.ForeColor = System.Drawing.Color.White
-        Me.GCLIENT.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
-        Me.GCLIENT.ThemeStyle.HeaderStyle.Height = 4
-        Me.GCLIENT.ThemeStyle.ReadOnly = False
-        Me.GCLIENT.ThemeStyle.RowsStyle.BackColor = System.Drawing.Color.White
-        Me.GCLIENT.ThemeStyle.RowsStyle.BorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal
-        Me.GCLIENT.ThemeStyle.RowsStyle.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.GCLIENT.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
-        Me.GCLIENT.ThemeStyle.RowsStyle.Height = 22
-        Me.GCLIENT.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GCLIENT.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
+        Me.GCLIENTT.DefaultCellStyle = DataGridViewCellStyle3
+        Me.GCLIENTT.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.GCLIENTT.Location = New System.Drawing.Point(245, 46)
+        Me.GCLIENTT.Name = "GCLIENTT"
+        Me.GCLIENTT.RowHeadersVisible = False
+        Me.GCLIENTT.Size = New System.Drawing.Size(544, 438)
+        Me.GCLIENTT.TabIndex = 14
+        Me.GCLIENTT.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White
+        Me.GCLIENTT.ThemeStyle.AlternatingRowsStyle.Font = Nothing
+        Me.GCLIENTT.ThemeStyle.AlternatingRowsStyle.ForeColor = System.Drawing.Color.Empty
+        Me.GCLIENTT.ThemeStyle.AlternatingRowsStyle.SelectionBackColor = System.Drawing.Color.Empty
+        Me.GCLIENTT.ThemeStyle.AlternatingRowsStyle.SelectionForeColor = System.Drawing.Color.Empty
+        Me.GCLIENTT.ThemeStyle.BackColor = System.Drawing.Color.White
+        Me.GCLIENTT.ThemeStyle.GridColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.GCLIENTT.ThemeStyle.HeaderStyle.BackColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.GCLIENTT.ThemeStyle.HeaderStyle.BorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None
+        Me.GCLIENTT.ThemeStyle.HeaderStyle.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.GCLIENTT.ThemeStyle.HeaderStyle.ForeColor = System.Drawing.Color.White
+        Me.GCLIENTT.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing
+        Me.GCLIENTT.ThemeStyle.HeaderStyle.Height = 4
+        Me.GCLIENTT.ThemeStyle.ReadOnly = False
+        Me.GCLIENTT.ThemeStyle.RowsStyle.BackColor = System.Drawing.Color.White
+        Me.GCLIENTT.ThemeStyle.RowsStyle.BorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal
+        Me.GCLIENTT.ThemeStyle.RowsStyle.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.GCLIENTT.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
+        Me.GCLIENTT.ThemeStyle.RowsStyle.Height = 22
+        Me.GCLIENTT.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(231, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(255, Byte), Integer))
+        Me.GCLIENTT.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(71, Byte), Integer), CType(CType(69, Byte), Integer), CType(CType(94, Byte), Integer))
         '
         'BTN_MODIFY
         '
@@ -179,7 +180,8 @@ Partial Class Client
         Me.TNAME_C.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
         Me.TNAME_C.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer), CType(CType(138, Byte), Integer))
         Me.TNAME_C.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.TNAME_C.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.TNAME_C.Font = New System.Drawing.Font("Segoe UI", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TNAME_C.ForeColor = System.Drawing.Color.Black
         Me.TNAME_C.HoverState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.TNAME_C.Location = New System.Drawing.Point(33, 362)
         Me.TNAME_C.Name = "TNAME_C"
@@ -189,17 +191,6 @@ Partial Class Client
         Me.TNAME_C.Size = New System.Drawing.Size(145, 36)
         Me.TNAME_C.TabIndex = 9
         '
-        'PICTURE_CLIENT
-        '
-        Me.PICTURE_CLIENT.BackColor = System.Drawing.Color.Transparent
-        Me.PICTURE_CLIENT.ImageRotate = 0!
-        Me.PICTURE_CLIENT.Location = New System.Drawing.Point(46, 142)
-        Me.PICTURE_CLIENT.Name = "PICTURE_CLIENT"
-        Me.PICTURE_CLIENT.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
-        Me.PICTURE_CLIENT.Size = New System.Drawing.Size(120, 120)
-        Me.PICTURE_CLIENT.TabIndex = 8
-        Me.PICTURE_CLIENT.TabStop = False
-        '
         'TYPE_CLIENT
         '
         Me.TYPE_CLIENT.BackColor = System.Drawing.Color.Transparent
@@ -208,8 +199,8 @@ Partial Class Client
         Me.TYPE_CLIENT.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.TYPE_CLIENT.FocusedColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.TYPE_CLIENT.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.TYPE_CLIENT.Font = New System.Drawing.Font("Segoe UI", 10.0!)
-        Me.TYPE_CLIENT.ForeColor = System.Drawing.Color.FromArgb(CType(CType(68, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(112, Byte), Integer))
+        Me.TYPE_CLIENT.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TYPE_CLIENT.ForeColor = System.Drawing.Color.Black
         Me.TYPE_CLIENT.ItemHeight = 30
         Me.TYPE_CLIENT.Location = New System.Drawing.Point(33, 426)
         Me.TYPE_CLIENT.Name = "TYPE_CLIENT"
@@ -224,8 +215,8 @@ Partial Class Client
         Me.CID_CLIENT.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.CID_CLIENT.FocusedColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
         Me.CID_CLIENT.FocusedState.BorderColor = System.Drawing.Color.FromArgb(CType(CType(94, Byte), Integer), CType(CType(148, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.CID_CLIENT.Font = New System.Drawing.Font("Segoe UI", 10.0!)
-        Me.CID_CLIENT.ForeColor = System.Drawing.Color.FromArgb(CType(CType(68, Byte), Integer), CType(CType(88, Byte), Integer), CType(CType(112, Byte), Integer))
+        Me.CID_CLIENT.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CID_CLIENT.ForeColor = System.Drawing.Color.Black
         Me.CID_CLIENT.ItemHeight = 30
         Me.CID_CLIENT.Location = New System.Drawing.Point(33, 298)
         Me.CID_CLIENT.Name = "CID_CLIENT"
@@ -270,21 +261,39 @@ Partial Class Client
         Me.BTN_CLOSE_CLT.Size = New System.Drawing.Size(40, 31)
         Me.BTN_CLOSE_CLT.TabIndex = 16
         '
+        'PICTURE_CLIENT
+        '
+        Me.PICTURE_CLIENT.BackColor = System.Drawing.Color.Transparent
+        Me.PICTURE_CLIENT.BackgroundImage = Global.khidma.My.Resources.Resources.user__2_
+        Me.PICTURE_CLIENT.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.PICTURE_CLIENT.FillColor = System.Drawing.Color.Transparent
+        Me.PICTURE_CLIENT.ImageRotate = 0!
+        Me.PICTURE_CLIENT.Location = New System.Drawing.Point(47, 143)
+        Me.PICTURE_CLIENT.Name = "PICTURE_CLIENT"
+        Me.PICTURE_CLIENT.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
+        Me.PICTURE_CLIENT.Size = New System.Drawing.Size(120, 120)
+        Me.PICTURE_CLIENT.TabIndex = 17
+        Me.PICTURE_CLIENT.TabStop = False
+        '
+        'OpenFileDialog1
+        '
+        Me.OpenFileDialog1.FileName = "OpenFileDialog1"
+        '
         'Client
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackgroundImage = Global.khidma.My.Resources.Resources.KHIDMA_CLIENT_FORM
         Me.ClientSize = New System.Drawing.Size(816, 531)
+        Me.Controls.Add(Me.PICTURE_CLIENT)
         Me.Controls.Add(Me.BTN_CLOSE_CLT)
-        Me.Controls.Add(Me.GCLIENT)
+        Me.Controls.Add(Me.GCLIENTT)
         Me.Controls.Add(Me.BTN_MODIFY)
         Me.Controls.Add(Me.BTN_DELETE)
         Me.Controls.Add(Me.BTN_SEARCH)
         Me.Controls.Add(Me.Guna2CircleButton1)
         Me.Controls.Add(Me.BTN_BLOCK)
         Me.Controls.Add(Me.TNAME_C)
-        Me.Controls.Add(Me.PICTURE_CLIENT)
         Me.Controls.Add(Me.TYPE_CLIENT)
         Me.Controls.Add(Me.CID_CLIENT)
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
@@ -292,21 +301,22 @@ Partial Class Client
         Me.Name = "Client"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "Khidma - Client"
-        CType(Me.GCLIENT, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.GCLIENTT, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.PICTURE_CLIENT, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
 
     End Sub
 
-    Friend WithEvents GCLIENT As Guna.UI2.WinForms.Guna2DataGridView
+    Friend WithEvents GCLIENTT As Guna.UI2.WinForms.Guna2DataGridView
     Friend WithEvents BTN_MODIFY As Guna.UI2.WinForms.Guna2CircleButton
     Friend WithEvents BTN_DELETE As Guna.UI2.WinForms.Guna2CircleButton
     Friend WithEvents BTN_SEARCH As Guna.UI2.WinForms.Guna2CircleButton
     Friend WithEvents BTN_BLOCK As Guna.UI2.WinForms.Guna2CircleButton
     Friend WithEvents TNAME_C As Guna.UI2.WinForms.Guna2TextBox
-    Friend WithEvents PICTURE_CLIENT As Guna.UI2.WinForms.Guna2CirclePictureBox
     Friend WithEvents TYPE_CLIENT As Guna.UI2.WinForms.Guna2ComboBox
     Friend WithEvents CID_CLIENT As Guna.UI2.WinForms.Guna2ComboBox
     Friend WithEvents Guna2CircleButton1 As Guna.UI2.WinForms.Guna2CircleButton
     Friend WithEvents BTN_CLOSE_CLT As Guna.UI2.WinForms.Guna2CircleButton
+    Friend WithEvents PICTURE_CLIENT As Guna.UI2.WinForms.Guna2CirclePictureBox
+    Friend WithEvents OpenFileDialog1 As OpenFileDialog
 End Class

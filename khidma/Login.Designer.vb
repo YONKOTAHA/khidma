@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Login
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,7 +20,7 @@ Partial Class Login
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Login))
@@ -28,7 +28,6 @@ Partial Class Login
         Me.CLG = New Guna.UI2.WinForms.Guna2ComboBox()
         Me.TimerLOG = New System.Windows.Forms.Timer(Me.components)
         Me.PGLOG = New System.Windows.Forms.ProgressBar()
-        Me.BTN_CLOSE_LOG = New Guna.UI2.WinForms.Guna2CircleButton()
         Me.SuspendLayout()
         '
         'TPASS
@@ -84,32 +83,12 @@ Partial Class Login
         Me.PGLOG.Size = New System.Drawing.Size(100, 23)
         Me.PGLOG.TabIndex = 2
         '
-        'BTN_CLOSE_LOG
-        '
-        Me.BTN_CLOSE_LOG.BackColor = System.Drawing.Color.Transparent
-        Me.BTN_CLOSE_LOG.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.BTN_CLOSE_LOG.DisabledState.BorderColor = System.Drawing.Color.DarkGray
-        Me.BTN_CLOSE_LOG.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray
-        Me.BTN_CLOSE_LOG.DisabledState.FillColor = System.Drawing.Color.FromArgb(CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer), CType(CType(169, Byte), Integer))
-        Me.BTN_CLOSE_LOG.DisabledState.ForeColor = System.Drawing.Color.FromArgb(CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer), CType(CType(141, Byte), Integer))
-        Me.BTN_CLOSE_LOG.FillColor = System.Drawing.Color.Transparent
-        Me.BTN_CLOSE_LOG.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.BTN_CLOSE_LOG.ForeColor = System.Drawing.Color.White
-        Me.BTN_CLOSE_LOG.Image = Global.khidma.My.Resources.Resources.CLOSE_White
-        Me.BTN_CLOSE_LOG.ImageSize = New System.Drawing.Size(40, 40)
-        Me.BTN_CLOSE_LOG.Location = New System.Drawing.Point(273, 12)
-        Me.BTN_CLOSE_LOG.Name = "BTN_CLOSE_LOG"
-        Me.BTN_CLOSE_LOG.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle
-        Me.BTN_CLOSE_LOG.Size = New System.Drawing.Size(40, 43)
-        Me.BTN_CLOSE_LOG.TabIndex = 5
-        '
         'Login
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackgroundImage = Global.khidma.My.Resources.Resources.KHIDAM_LOGIN_FORM
         Me.ClientSize = New System.Drawing.Size(325, 498)
-        Me.Controls.Add(Me.BTN_CLOSE_LOG)
         Me.Controls.Add(Me.PGLOG)
         Me.Controls.Add(Me.CLG)
         Me.Controls.Add(Me.TPASS)
@@ -128,5 +107,4 @@ Partial Class Login
     Friend WithEvents CLG As Guna.UI2.WinForms.Guna2ComboBox
     Friend WithEvents TimerLOG As Timer
     Friend WithEvents PGLOG As ProgressBar
-    Friend WithEvents BTN_CLOSE_LOG As Guna.UI2.WinForms.Guna2CircleButton
 End Class
